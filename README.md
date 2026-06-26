@@ -139,6 +139,15 @@ Each entry includes different types of information:
 
 ---
 
+### Projects Using This Data
+
+Tools and projects built on top of this vocabulary dataset:
+
+- [Mandarin Flashcards — HSK 1–3](https://ordinarymantrying.com/tools/mandarin-flashcards.html) — Browser flashcard tool with 400 HSK words, spaced repetition, pinyin popup, and a story reader. Pure HTML, no login. · [GitHub](https://github.com/daligao/mandarin-flashcards)
+- [Chinese Antonyms Game — 反义词连连看](https://ordinarymantrying.com/tools/chinese-antonyms.html) — Match 380 HSK-aligned opposite-word pairs across 3 difficulty levels. · [GitHub](https://github.com/daligao/chinese-antonyms-game)
+
+---
+
 ### Community
 
 In case you want to ask a question, suggest an idea, or practically anything related to this project - feel free! Everything and everyone is welcome.
